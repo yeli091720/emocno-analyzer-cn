@@ -1,0 +1,6 @@
+streamlit>=1.30.0
+snownlp>=0.12.3
+pandas>=2.0.0
+pyecharts>=2.0.4
+pillow>=9.0.0
+numpy>=1.24.0
